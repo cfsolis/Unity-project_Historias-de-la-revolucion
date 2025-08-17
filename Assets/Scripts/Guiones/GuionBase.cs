@@ -31,8 +31,6 @@ public abstract class GuionBase : MonoBehaviour
     public GameObject fadepanel;
 
     public GameHandler gameHandler;
-
-    public AchievementRenderer logros;
    
     protected virtual void Start() //Inicializar la escena
     {
