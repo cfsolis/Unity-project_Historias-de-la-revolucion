@@ -9,38 +9,41 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: 7892ad2c831f50f49a38fcc6ff06d0d5
   - enabled: 1
-    path: Assets/Scenes/01_Intro.unity
-    guid: 36c1f27d026818c4f9f5f61fcde06245
+    path: Assets/Scenes/01_Juanito y el porfiriato/01_Juego.unity
+    guid: ed3f6b1deaf56e546b716f4d7a52e827
   - enabled: 1
-    path: Assets/Scenes/01_Prologo.unity
-    guid: 39cc2e9bbbc018a46bd5a1392d2fd019
-  - enabled: 1
-    path: Assets/Scenes/01_Outro.unity
+    path: Assets/Scenes/01_Juanito y el porfiriato/01_Outro.unity
     guid: a8b6d76058e1e904f92deb190f025cbf
   - enabled: 1
-    path: Assets/Scenes/02_Intro.unity
-    guid: be10a444f07a713448bc02c70e99ce28
+    path: Assets/Scenes/02_Carmen Telegrafista/02_Juego.unity
+    guid: 9d7b7929cb0cf2c4fb9768165aca883e
   - enabled: 1
-    path: Assets/Scenes/02_Juarez.unity
-    guid: 2ab6db69966a57349a5357f5666a6c9f
+    path: Assets/Scenes/02_Carmen Telegrafista/02_Outro.unity
+    guid: 4179ac018af4e5c4b969d1c5c39ae8ca
   - enabled: 1
-    path: Assets/Scenes/02_Outro.unity
-    guid: ff1ff72c5cb1c8a4c9cb4d49815b80c5
+    path: Assets/Scenes/03_Carlos/03_Juego.unity
+    guid: 307e51b723be77d44b96f571d25da7ad
   - enabled: 1
-    path: Assets/Scenes/03_Intro.unity
-    guid: 623981d1c8b79a3448d4a904b35457f1
+    path: Assets/Scenes/03_Carlos/03_Outro.unity
+    guid: a10b4053b5a76ff45a5bac277e88432c
   - enabled: 1
-    path: Assets/Scenes/03_Elecciones.unity
-    guid: e11cb21ce00317440be00ffa12187399
+    path: Assets/Scenes/04_Miguel/04_Intro.unity
+    guid: a811f4058c455294ba2ccb1d66e0a9d2
   - enabled: 1
-    path: Assets/Scenes/03_Outro.unity
-    guid: ba755aa7758dbd1449ab6f09b51cf7cf
+    path: Assets/Scenes/04_Miguel/04_Juego.unity
+    guid: 765912bf7dde2384595d981a2713679c
   - enabled: 1
-    path: Assets/Scenes/04_Intro.unity
-    guid: 00442b696674a1b4d9c98afb5ef2e8ff
+    path: Assets/Scenes/04_Miguel/04_Outro.unity
+    guid: 5d12dff6225f5ba4c95654549373204b
   - enabled: 1
-    path: Assets/Scenes/04_Decena.unity
-    guid: 5fb068e098b310f45a22f2e57e6ca188
+    path: Assets/Scenes/05_Dolores/05_Intro.unity
+    guid: 3dcc08bb57a7e85478c4c16079ec4509
+  - enabled: 1
+    path: Assets/Scenes/05_Dolores/05_Juego.unity
+    guid: 58de4840da1352f438db9d421a933678
+  - enabled: 1
+    path: Assets/Scenes/05_Dolores/05_Outro.unity
+    guid: 5d23b051d481ce64c9950937267e16a4
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 3590b91b4603b465dbb4216d601bff33, type: 3}
   m_UseUCBPForAssetBundles: 0

@@ -2,7 +2,7 @@ using UnityEngine;
 using DG.Tweening;
 using UnityEngine.UI;
 
-public class Introscript : MonoBehaviour
+public class IntroScript : MonoBehaviour
 {
     [SerializeField] CanvasGroup Cita;
     [SerializeField] CanvasGroup Creditos;
