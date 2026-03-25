@@ -1015,6 +1015,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
       value: 45
       objectReference: {fileID: 0}
+    - target: {fileID: 2614623908320483746, guid: fb4f1fd280436bc488750ccca011c82e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7340382492034728529, guid: c4f673a0ae7845549b060fc52647812d, type: 3}
     - target: {fileID: 4050168000268319496, guid: fb4f1fd280436bc488750ccca011c82e, type: 3}
       propertyPath: m_Name
       value: Oficina
@@ -2405,7 +2409,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2789220769070474005, guid: b0423471e22dac24491b2b410bff91df, type: 3}
+  m_Sprite: {fileID: 7443431167102619161, guid: fe11b76bde4bb1b43ae6d55529b306c4, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3566,7 +3570,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2690801169092170431, guid: b0655632b6f11494f9dc99d15dd0e017, type: 3}
+  m_Sprite: {fileID: -4395389095166182554, guid: 5efa55c1503443244ac9f533d77a1e5f, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4087,11 +4091,11 @@ PrefabInstance:
     - target: {fileID: 3433276247376168217, guid: 415e0bb7aba2ce54bb29b8b3ec93a612, type: 3}
       propertyPath: m_Resource
       value: 
-      objectReference: {fileID: 8300000, guid: a609709874af36341b449872f18fc314, type: 3}
+      objectReference: {fileID: 8300000, guid: b14aa06ce317873429876668d238f8b3, type: 3}
     - target: {fileID: 3433276247376168217, guid: 415e0bb7aba2ce54bb29b8b3ec93a612, type: 3}
       propertyPath: m_audioClip
       value: 
-      objectReference: {fileID: 8300000, guid: a609709874af36341b449872f18fc314, type: 3}
+      objectReference: {fileID: 8300000, guid: b14aa06ce317873429876668d238f8b3, type: 3}
     - target: {fileID: 4933116289350689646, guid: 415e0bb7aba2ce54bb29b8b3ec93a612, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -4264,6 +4268,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
       value: 39
       objectReference: {fileID: 0}
+    - target: {fileID: 2614623908320483746, guid: fb4f1fd280436bc488750ccca011c82e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7340382492034728529, guid: c4f673a0ae7845549b060fc52647812d, type: 3}
     - target: {fileID: 4050168000268319496, guid: fb4f1fd280436bc488750ccca011c82e, type: 3}
       propertyPath: m_Name
       value: Obrero

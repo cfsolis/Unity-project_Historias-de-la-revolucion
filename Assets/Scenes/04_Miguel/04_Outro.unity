@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5066698317513790510, guid: e3978898541de2345b74a871a769ea90, type: 3}
+  m_Sprite: {fileID: 4003874914882221234, guid: c0515a701037d24459995b832b38c2ca, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -232,7 +232,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 613841335053322024, guid: 3a4db5eb735769a40b3420f1ab967dba, type: 3}
+  m_Sprite: {fileID: 551776712725602132, guid: 2db1c4dd4c2738b40b4d6e2386a98b2c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -295,7 +295,7 @@ AudioSource:
   m_GameObject: {fileID: 429581397}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -4748998207960809467, guid: ab7a1a4da94515e418fc462a2aa5e7be, type: 2}
   m_audioClip: {fileID: 8300000, guid: 6eb15b3ff73eaf94dad4265b5f655bd6, type: 3}
   m_Resource: {fileID: 8300000, guid: 6eb15b3ff73eaf94dad4265b5f655bd6, type: 3}
   m_PlayOnAwake: 1
@@ -762,7 +762,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 4275561568683300268, guid: 4d0c0061ced3bd84c95438d0b8b67f06, type: 3}
+  m_Sprite: {fileID: -5622108754414161558, guid: 59d798d316541c4408b085a99dad9e5c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1055,7 +1055,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2647075898471052784, guid: 0543086a5a2777447b24f3e628b1e3ee, type: 3}
+  m_Sprite: {fileID: -7945644374125245778, guid: 19a4007f03cf2ef41ac8ea32292337a0, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1111,7 +1111,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5066698317513790510, guid: e3978898541de2345b74a871a769ea90, type: 3}
+  m_Sprite: {fileID: 1739426365940286098, guid: 1b48bc33bde9db1478364e16bd491ff2, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

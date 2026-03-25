@@ -31,9 +31,7 @@ public abstract class GuionBase : MonoBehaviour
 
     //########## Variables para funcionalidad ##########//
     [SerializeField] protected int indiceGuion; //Indice para el guion
-
     [SerializeField] protected SistemaDeLogros Logros;
-
     private bool PermitirTecla = false; //Permitir continuar los dialogos con teclazo
     private int DialogoSiguiente;
 
